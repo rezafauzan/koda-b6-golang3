@@ -1,0 +1,31 @@
+package main
+
+import (
+	"fmt"
+	. "koda-b6-golang3/lib"
+)
+
+func main(){
+	names := []string{
+	"Reza Fauzan",
+	"John Smith",
+	"Akira Tanaka",
+	"Li Wei",
+	"Lo Wei",
+	"Lu Wei",
+	"Le Wei",
+	"Mohammed Ali",
+	"Hans Müller",
+	"Jean Dupont",
+	"Victor Dupont",
+	"Parse Dupont",
+	"String Dupont",
+	"Ivan Petrov",
+	"Min-jun Kim",
+}
+
+	fmt.Println(FindTextArray(names, "ReZa"))
+	fmt.Println(FindTextArray(names, "AKiRA"))
+	fmt.Println(FindTextArray(names, "weI"))
+	fmt.Println(FindTextArray(names, "Pont"))
+}
