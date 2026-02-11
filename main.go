@@ -23,9 +23,13 @@ func main(){
 	"Ivan Petrov",
 	"Min-jun Kim",
 }
-
-	fmt.Println(FindTextArray(names, "ReZa"))
-	fmt.Println(FindTextArray(names, "AKiRA"))
-	fmt.Println(FindTextArray(names, "weI"))
-	fmt.Println(FindTextArray(names, "Pont"))
+	fmt.Println("Masukan keyword untuk mencari nama : ")
+	var input string
+	fmt.Scan(&input)
+	fmt.Printf("berikut nama-nama yang ditemukan dengan keyword %s: \n", input)
+	fmt.Println(FindTextArray(names, input))
+	// fmt.Println(FindTextArray(names, "ReZa"))
+	// fmt.Println(FindTextArray(names, "AKiRA"))
+	// fmt.Println(FindTextArray(names, "weI"))
+	// fmt.Println(FindTextArray(names, "Pont"))
 }
